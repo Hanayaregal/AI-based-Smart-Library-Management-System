@@ -1,0 +1,10 @@
+installer/
+koha-tmpl/
+misc/
+t/
+skel/
+blib/
+cache/
+logs/
+tmp/
+node_modules/
